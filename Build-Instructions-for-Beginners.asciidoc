@@ -288,7 +288,7 @@ cp libz.so $DESTDIR
 		 ___________________
 		|___________________|
 		
-Finally, because I am OCD about this:
+Finally:
 chmod a-x $DESTDIR/*
 That's it! You should be able to zip your game directory and distribute it to friends,
 relatives, and customers!
