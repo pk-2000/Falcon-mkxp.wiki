@@ -13,7 +13,7 @@ hg clone http://hg.libsdl.org/SDL_ttf/
 git clone https://github.com/Ancurio/SDL_sound.git
 wget https://cache.ruby-lang.org/pub/ruby/2.1/ruby-2.1.10.tar.gz
 tar xvf ruby-2.1.10.tar.gz
-git clone https://github.com/Ancurio/mkxp.git
+git clone https://github.com/pk-2000/mkxp.git
 		 ___________________
 		|___________________|
 
