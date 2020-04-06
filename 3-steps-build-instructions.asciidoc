@@ -92,14 +92,7 @@ set(MRIVERSION "2.1" CACHE STRING "Version of MRI to link with")
 to:
 set(MRIVERSION "​ 2.2​ " CACHE STRING "Version of MRI to link with")
 ...or whatever ruby version you're using.
-Also change:
 
-CMakeLists.txt
-...in target_link_libraries(), find:
-${PLATFORM_LIBRARIES}
-...and change it to:
-${PLATFORM_LIBRARIES}
-/usr/local/lib/libruby-static.a
 
 
 Step 3: We are now set to finish compiling, installing the dependencies and building our package. 
